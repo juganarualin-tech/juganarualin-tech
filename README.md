@@ -2,7 +2,7 @@
 
 **Tehnician Web · E-commerce, SEO & proiecte web cu AI**
 
-De peste 6 ani ajut afaceri să vândă online: magazine online, site-uri de prezentare, profil Google / Google Maps, SEO și Social Media.
+Lucrez în domeniu de peste 6 ani, cu experiență în magazine online, site-uri de prezentare, profil Google / Google Maps, SEO și Social Media.
 
 🌐 Portofoliu: [alin-juganaru.vercel.app](https://alin-juganaru.vercel.app)  
 💼 LinkedIn: [linkedin.com/in/alin-juganaru](https://www.linkedin.com/in/alin-juganaru/)  
